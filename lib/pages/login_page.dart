@@ -23,7 +23,6 @@ class LoginPage extends StatelessWidget {
           Padding(
             padding: EdgeInsetsGeometry.symmetric(horizontal: 20),
             child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 // Username
                 TextFormField(
@@ -107,36 +106,33 @@ class LoginPage extends StatelessWidget {
                 ),
                 // button login
                 const SizedBox(height: 100.0),
-                Align(
-                  alignment: AlignmentGeometry.center,
-                  child: Text.rich(
-                    // Text.rich → dipakai kalau kita mau bikin teks dengan beberapa style berbeda
-                    // dalam satu baris atau satu kalimat
-                    TextSpan(
-                      children: [
-                        // Bagian pertama dari kalimat
-                        TextSpan(
-                          text: 'Belum punya akun? ', // teks biasa
-                          style: TextStyle(
-                            fontSize: 16,
-                            color: secondaryColor, // warna abu-abu / sekunder
-                          ),
+                Text.rich(
+                  // Text.rich → dipakai kalau kita mau bikin teks dengan beberapa style berbeda
+                  // dalam satu baris atau satu kalimat
+                  TextSpan(
+                    children: [
+                      // Bagian pertama dari kalimat
+                      TextSpan(
+                        text: 'Belum punya akun? ', // teks biasa
+                        style: TextStyle(
+                          fontSize: 16,
+                          color: secondaryColor, // warna abu-abu / sekunder
                         ),
+                      ),
 
-                        // Bagian kedua dari kalimat (teks "Daftar")
-                        TextSpan(
-                          text: 'Daftar',
-                          style: TextStyle(
-                            fontSize: 16,
-                            color: primaryColor, // warna hijau (utama)
-                            fontWeight:
-                                FontWeight.w600, // lebih tebal (semi-bold)
-                          ),
+                      // Bagian kedua dari kalimat (teks "Daftar")
+                      TextSpan(
+                        text: 'Daftar',
+                        style: TextStyle(
+                          fontSize: 16,
+                          color: primaryColor, // warna hijau (utama)
+                          fontWeight:
+                              FontWeight.w600, // lebih tebal (semi-bold)
                         ),
-                      ],
-                    ),
-                    // textAlign: TextAlign.center,
+                      ),
+                    ],
                   ),
+                  // textAlign: TextAlign.center,
                 ),
               ],
             ),
